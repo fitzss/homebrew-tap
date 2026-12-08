@@ -1,8 +1,8 @@
 class Gitbills < Formula
   desc "Offline PR security X-Ray, AGENTS.md policy preflight, proof, and MCP server"
   homepage "https://gitbills.com"
-  url "https://files.pythonhosted.org/packages/e1/50/517c443b2a0f9547d1a5330ba6d07c2fbfd762bcfa918ad5ee102ea16875/gitbills-0.4.0.tar.gz"
-  sha256 "f41ed36aaca7416f87056e5feabce16453202a412c4786716d3c9af6ede75560"
+  url "https://files.pythonhosted.org/packages/df/4c/ca1ba9e33b24b3487f73b48b1ffcfead4c19d3107a85ad8c25cccfcb435f/gitbills-0.4.1.tar.gz"
+  sha256 "c01687fce0268585c955e6b27eab6daf3de84e773a79fdc0a2df26d51214838d"
   license "MIT"
 
   depends_on "python@3.12"
@@ -18,6 +18,6 @@ class Gitbills < Formula
   end
 
   test do
-    assert_match "0.4.0", shell_output("#{bin}/gitbills --version")
+    assert_match "0.4.1", shell_output("#{bin}/gitbills --version")
   end
 end
