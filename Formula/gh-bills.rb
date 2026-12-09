@@ -1,28 +1,28 @@
 class GhBills < Formula
-  desc "Maintainer terminal PR triage, receipt X-Ray, execution attestations, and multilateral clearing CLI"
+  desc "Maintainer terminal PR triage, receipt X-Ray, scout miner, execution attestations, and clearing CLI"
   homepage "https://gitbills.com"
-  version "0.2.6"
+  version "0.2.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.6/gh-bills_v0.2.6_darwin-arm64"
-      sha256 "13b39d2be331606adbe090c8529957edc93c7ecb81ef424f419a7b268575de88"
+      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.7/gh-bills_v0.2.7_darwin-arm64"
+      sha256 "d5b76dc614b5ca4de15f5019df1d65514d537436c3c82b9d452fcb4981fb93a0"
     end
     on_intel do
-      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.6/gh-bills_v0.2.6_darwin-amd64"
-      sha256 "6a5eb42fd916a7ea98515c2a7e0dde79314b6ab67ceb5c6a9e42658827253af5"
+      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.7/gh-bills_v0.2.7_darwin-amd64"
+      sha256 "6c0462ccd1f7d5fa635462bb104856062ff37cdd7f6893681da1cb79f9e0a671"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.6/gh-bills_v0.2.6_linux-arm64"
-      sha256 "8b3dbb2a72fcdc8297acb8a134ebbf03eecaad0c8240e7944de90b4322e83b1f"
+      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.7/gh-bills_v0.2.7_linux-arm64"
+      sha256 "12daadcca549f74515e0f09b1e3a3903bfd7630279ee3c54b13d52bce74a4422"
     end
     on_intel do
-      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.6/gh-bills_v0.2.6_linux-amd64"
-      sha256 "a281327e7b12502f34636742288a87eaaf00089c59ff0aae18186e782352e77c"
+      url "https://github.com/fitzss/gh-bills/releases/download/v0.2.7/gh-bills_v0.2.7_linux-amd64"
+      sha256 "6431e7c134789635b947a473626afeb2c723df2f84808dbd0c4b69291ac5c29f"
     end
   end
 
@@ -33,6 +33,6 @@ class GhBills < Formula
   end
 
   test do
-    assert_match "gh-bills 0.2.6", shell_output("#{bin}/gh-bills --version")
+    assert_match "gh-bills 0.2.7", shell_output("#{bin}/gh-bills --version")
   end
 end
