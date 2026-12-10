@@ -1,8 +1,8 @@
 class Gitbills < Formula
   desc "Offline PR security X-Ray, SARIF 2.1.0, bwrap sandbox runner, adversarial peer reviews, clearing, and 21-tool MCP server"
   homepage "https://gitbills.com"
-  url "https://files.pythonhosted.org/packages/54/8d/bfd79dfb5bc4723b81e63902afae7d306b7f146443f8cecd804f8e4ccfe0/gitbills-0.14.0.tar.gz"
-  sha256 "74347d02b77528d1311fe1fe730e26059b8c8a99f268dbfacf4c0e874942a96e"
+  url "https://files.pythonhosted.org/packages/94/21/06e4706367a719ea9427f6c039340239ebba834fea6406045c48ac6c4a94/gitbills-0.15.0.tar.gz"
+  sha256 "d92527aa87c6935deaea5340eadf69afb017dd5a6f8058ebfad467a09951b8e7"
   license "MIT"
 
   depends_on "python@3.12"
@@ -18,6 +18,6 @@ class Gitbills < Formula
   end
 
   test do
-    assert_match "0.14.0", shell_output("#{bin}/gitbills --version")
+    assert_match "0.15.0", shell_output("#{bin}/gitbills --version")
   end
 end
